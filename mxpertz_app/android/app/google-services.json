@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "239830954777",
+    "project_id": "mxpertz-dipti-app",
+    "storage_bucket": "mxpertz-dipti-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239830954777:android:b697affa33595c81414b88",
+        "android_client_info": {
+          "package_name": "com.example.mxpertz_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBztHpWAmUrkmMYp7kNxFCNYPx7RJzPHFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
